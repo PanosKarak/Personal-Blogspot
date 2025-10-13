@@ -1,0 +1,32 @@
+ <%- include("partials/header.ejs") %>
+
+<main>
+
+  <h1>Quotes Archives</h1>
+
+  <form action="/submit-quote" method="POST" class="quote-form">
+  <input contenteditable="true" type="text" name="fName" placeholder="First name">
+  <input contenteditable="true" type="text" name="lName" placeholder="Last name">
+  <input contenteditable="true" type="text" name="quote" placeholder="Write your quote" class="quote-input">
+  <input contenteditable="true" type="text" name="author" placeholder="Quote's Author">
+  <input contenteditable="true" type="submit" class="submit-btn" value="Submit">
+  </form>
+
+  <hr>
+
+<h2>All Quotes:</h2>
+<div class="container">
+  <ul>
+  <% quotes.forEach(q => { %>
+    <li>
+      <strong><%= q.author %> (<%= q.fName %> <%= q.lName %>) said: "<%= q.quote %>" </strong>
+      <em>[<%= q.timestamp %>]</em>
+    </li>
+  <% }) %>
+</ul>
+</div>
+
+
+</main>
+
+  <%- include("partials/footer.ejs") %>

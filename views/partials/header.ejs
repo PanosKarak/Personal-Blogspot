@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles/main.css">
+    <title>Panagiotis Karakoulas 's Blog</title>
+</head>
+<body>
+    <header id="header">
+        <div class="topnav">
+            <a href="/" class="logo">
+                <img src="/images/logo.png" alt="Panagiotis Karakoulas logo">
+            </a>
+            <div class="nav-links">
+                <a class="<%= currentPage === 'home' ? 'active' : '' %>" href="/">Home</a>
+                <a class="<%= currentPage === 'new-post' ? 'active' : '' %>" href="/new-post">New Post</a>
+                <a class="<%= currentPage === 'quotes' ? 'active' : '' %>" href="/quotes">Quotes</a>
+                <a class="<%= currentPage === 'about' ? 'active' : '' %>" href="/about">About</a>
+            </div>
+        </div>
+    </header>

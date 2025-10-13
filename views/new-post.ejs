@@ -1,0 +1,30 @@
+ <%- include("partials/header.ejs") %>
+
+<main>
+
+  <h1>Welcome to my new post page</h1>
+    
+    <form action="/submit-post" method="POST" class="post-form">
+  <input contenteditable="true" type="text" name="fName" placeholder="First name">
+  <input contenteditable="true" type="text" name="lName" placeholder="Last name">
+  <input contenteditable="true" type="text" name="post" placeholder="Write your post" class="post-input">
+  <input contenteditable="true" type="submit" class="submit-btn" value="Submit">
+  </form>
+
+  <hr>
+
+<h2>All Quotes:</h2>
+<div class="container">
+  <ul>
+  <% posts.forEach(q => { %>
+    <li>
+      <strong><%= q.fName %> <%= q.lName %> said: "<%= q.post %>" </strong>
+      <em>[<%= q.timestamp %>]</em>
+    </li>
+  <% }) %>
+</ul>
+</div>
+
+</main>
+
+  <%- include("partials/footer.ejs") %>
